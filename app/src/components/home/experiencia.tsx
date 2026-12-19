@@ -158,6 +158,7 @@ export function Experiencia() {
                 crecería con el vídeo; el porqué, en componentes.css. */}
             <BotonSonido
               videoRef={videoRef}
+              conEtiqueta
               className="exp-video-controles absolute bottom-4 right-4 z-10"
             />
           </figure>
