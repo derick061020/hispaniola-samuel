@@ -425,7 +425,7 @@ export function GaleriaMosaico({
           que las fotos son reales y de la zona donde se hace el tour. */}
       <p className="mt-2 flex items-center gap-1.5 text-xs font-medium text-navy/75 sm:text-sm">
         <BadgeCheck aria-hidden="true" className="size-4 shrink-0" />
-        {t('100% authentic images captured in the area where we operate our tours.')}
+        {t('100% real images captured in our tour area.')}
       </p>
 
       {lightbox !== null ? (
