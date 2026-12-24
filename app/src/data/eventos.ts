@@ -1,5 +1,6 @@
 import { traducible } from '@/lib/i18n'
 import { REELS_PRODUCTO } from '@/data/reels-producto'
+import { videoV } from '@/data/videos-version'
 
 // Contenido de las 3 LANDINGS de eventos v2 (PLAN-EVENTOS.md) — portado
 // VERBATIM de las 3 URLs de la web actual del cliente:
@@ -950,11 +951,11 @@ const PARTY_BOAT: FichaEvento = {
   // El clip de la rejilla (`videoProducto`) sigue siendo el de antes.
   // [2026-11-19, Sr. Fernando] Los 5 reels de arriba. Reparto en data/reels-producto.ts.
   reels: REELS_PRODUCTO.partyBoat,
-  videoGaleria: '/video/eventos/party-boat-galeria.mp4',
+  videoGaleria: videoV('/video/eventos/party-boat-galeria.mp4'),
   videoGaleriaCartel: { src: '/video/eventos/party-boat-cartel.mp4', poster: '/video/eventos/party-boat-cartel.jpg' },
   // [2026-11-17, MARKETING WEB / Sr. Fernando] El vídeo de los botes privados,
   // al lado del de party boat.
-  videoGaleria2: '/video/private-boats.mp4',
+  videoGaleria2: videoV('/video/private-boats.mp4'),
   videoGaleriaCartel2: { src: '/video/private-boats-cartel.mp4', poster: '/video/private-boats-poster.jpg' },
   videoProducto: {
     src: '/video/eventos/party-boat.mp4',
@@ -1160,11 +1161,11 @@ const BODAS: FichaEvento = {
   // para la rejilla.
   // [2026-11-19, Sr. Fernando] Los 5 reels de arriba. Reparto en data/reels-producto.ts.
   reels: REELS_PRODUCTO.weddings,
-  videoGaleria: '/video/eventos/weddings-reel.mp4',
+  videoGaleria: videoV('/video/eventos/weddings-reel.mp4'),
   videoGaleriaCartel: { src: '/video/eventos/weddings-reel-cartel.mp4', poster: '/video/eventos/weddings-reel-poster.jpg' },
   // [2026-11-17, MARKETING WEB / Sr. Fernando] El vídeo de los botes privados,
   // al lado del reel de boda.
-  videoGaleria2: '/video/private-boats.mp4',
+  videoGaleria2: videoV('/video/private-boats.mp4'),
   videoGaleriaCartel2: { src: '/video/private-boats-cartel.mp4', poster: '/video/private-boats-poster.jpg' },
   videoProducto: null,
   // FAQ de bodas — las 3 preguntas de la web del cliente + 1

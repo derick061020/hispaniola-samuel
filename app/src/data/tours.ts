@@ -10,6 +10,7 @@
 import { precioDeTramo, type AddOn } from '@/lib/tarifas'
 import { traducible } from '@/lib/i18n'
 import { REELS_PRODUCTO } from '@/data/reels-producto'
+import { videoV } from '@/data/videos-version'
 
 export type PasoItinerario = {
   hora: string
@@ -1461,7 +1462,7 @@ export const FICHAS: Record<string, FichaTour> = traducible({
     // ahora acompaña a bodas y party boat. 9:16, se abre con sonido al pulsar.
     // [2026-11-19, Sr. Fernando] Los 5 reels de arriba. Reparto en data/reels-producto.ts.
     reels: REELS_PRODUCTO.privateCharter,
-    videoGaleria: '/video/private-boats.mp4',
+    videoGaleria: videoV('/video/private-boats.mp4'),
     videoGaleriaCartel: {
       src: '/video/private-boats-cartel.mp4',
       poster: '/video/private-boats-poster.jpg',

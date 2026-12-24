@@ -1,4 +1,5 @@
 import { t } from '@/lib/i18n'
+import { sinVersion } from '@/data/videos-version'
 
 // ────────────────────────────────────────────────────────────────────
 // ALT, TITLE Y CAPTION DE CADA FOTO — «Guía SEO de fotografías»
@@ -269,6 +270,7 @@ export const VIDEOS_SEO: Record<string, string> = {
 
 /** Título del vídeo (traducido) o el respaldo. Sirve para `title` y `aria-label`. */
 export function tituloVideo(src: string, respaldo: string): string {
-  const v = VIDEOS_SEO[src]
+  // [2026-12-24] La clave va sin `?v=N` (vídeos reemplazados, data/videos-version.ts).
+  const v = VIDEOS_SEO[sinVersion(src)]
   return v ? t(v) : respaldo
 }
